@@ -1,0 +1,12 @@
+/// <reference types="vite/client" />
+
+interface ImportMetaEnv {
+  readonly VITE_USE_LOCAL_API: string;
+  readonly VITE_CLERK_PUBLISHABLE_KEY: string;
+  readonly VITE_CONVEX_URL: string;
+  readonly VITE_GITHUB_CLIENT_ID: string;
+}
+
+interface ImportMeta {
+  readonly env: ImportMetaEnv;
+}
